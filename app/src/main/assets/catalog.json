@@ -1,0 +1,54 @@
+{
+  "asOf": "2026-11-27",
+  "cards": [
+    { "id": "chase_freedom_flex", "issuer": "Chase", "name": "Freedom Flex", "network": "Mastercard", "baseRatePercent": 1.0, "colorStart": "#1A4B8C", "colorEnd": "#3A7BD5" },
+    { "id": "chase_freedom_unlimited", "issuer": "Chase", "name": "Freedom Unlimited", "network": "Visa", "baseRatePercent": 1.5, "colorStart": "#0F3D73", "colorEnd": "#2E6FB7" },
+    { "id": "chase_sapphire_preferred", "issuer": "Chase", "name": "Sapphire Preferred", "network": "Visa", "baseRatePercent": 1.0, "colorStart": "#0B2545", "colorEnd": "#13315C" },
+    { "id": "amex_blue_cash_preferred", "issuer": "American Express", "name": "Blue Cash Preferred", "network": "Amex", "baseRatePercent": 1.0, "colorStart": "#006FCF", "colorEnd": "#00A3E0" },
+    { "id": "amex_blue_cash_everyday", "issuer": "American Express", "name": "Blue Cash Everyday", "network": "Amex", "baseRatePercent": 1.0, "colorStart": "#4A90C2", "colorEnd": "#8CC8EB" },
+    { "id": "citi_double_cash", "issuer": "Citi", "name": "Double Cash", "network": "Mastercard", "baseRatePercent": 2.0, "colorStart": "#003B70", "colorEnd": "#056DAE" },
+    { "id": "citi_custom_cash", "issuer": "Citi", "name": "Custom Cash", "network": "Mastercard", "baseRatePercent": 1.0, "colorStart": "#00A1C9", "colorEnd": "#2BD4C8" },
+    { "id": "discover_it", "issuer": "Discover", "name": "Discover it Cash Back", "network": "Discover", "baseRatePercent": 1.0, "colorStart": "#E55C20", "colorEnd": "#F7A541" },
+    { "id": "capital_one_savor", "issuer": "Capital One", "name": "Savor", "network": "Mastercard", "baseRatePercent": 1.0, "colorStart": "#5B2A1E", "colorEnd": "#A0522D" },
+    { "id": "wells_fargo_active_cash", "issuer": "Wells Fargo", "name": "Active Cash", "network": "Visa", "baseRatePercent": 2.0, "colorStart": "#B31B1B", "colorEnd": "#E0462F" },
+    { "id": "bofa_customized_cash", "issuer": "Bank of America", "name": "Customized Cash Rewards", "network": "Visa", "baseRatePercent": 1.0, "colorStart": "#7A0019", "colorEnd": "#C8102E" }
+  ],
+  "offers": [
+    { "id": "cff_q4_online", "cardId": "chase_freedom_flex", "category": "online", "ratePercent": 5.0, "title": "Q4 rotating: select online retailers", "startDate": "2026-10-01", "endDate": "2026-12-31", "capNote": "Up to $1,500 in combined purchases this quarter", "requiresActivation": true },
+    { "id": "cff_q3_gas", "cardId": "chase_freedom_flex", "category": "gas", "ratePercent": 5.0, "title": "Q3 rotating: gas stations", "startDate": "2026-07-01", "endDate": "2026-09-30", "capNote": "Up to $1,500 in combined purchases this quarter", "requiresActivation": true },
+    { "id": "cff_dining", "cardId": "chase_freedom_flex", "category": "dining", "ratePercent": 3.0, "title": "Restaurants, takeout & delivery", "startDate": "2026-01-01" },
+    { "id": "cff_drugstore", "cardId": "chase_freedom_flex", "category": "drugstore", "ratePercent": 3.0, "title": "Drugstores", "startDate": "2026-01-01" },
+    { "id": "cff_travel", "cardId": "chase_freedom_flex", "category": "travel", "ratePercent": 5.0, "title": "Travel booked through Chase Travel", "startDate": "2026-01-01" },
+
+    { "id": "cfu_dining", "cardId": "chase_freedom_unlimited", "category": "dining", "ratePercent": 3.0, "title": "Restaurants, takeout & delivery", "startDate": "2026-01-01" },
+    { "id": "cfu_drugstore", "cardId": "chase_freedom_unlimited", "category": "drugstore", "ratePercent": 3.0, "title": "Drugstores", "startDate": "2026-01-01" },
+    { "id": "cfu_travel", "cardId": "chase_freedom_unlimited", "category": "travel", "ratePercent": 5.0, "title": "Travel booked through Chase Travel", "startDate": "2026-01-01" },
+
+    { "id": "csp_dining", "cardId": "chase_sapphire_preferred", "category": "dining", "ratePercent": 3.0, "title": "Dining (points, ~1¢ each)", "startDate": "2026-01-01" },
+    { "id": "csp_online_grocery", "cardId": "chase_sapphire_preferred", "category": "grocery", "ratePercent": 3.0, "title": "Online grocery (points, ~1¢ each)", "details": "Excludes Target, Walmart and wholesale clubs", "startDate": "2026-01-01" },
+    { "id": "csp_streaming", "cardId": "chase_sapphire_preferred", "category": "entertainment", "ratePercent": 3.0, "title": "Select streaming services (points)", "startDate": "2026-01-01" },
+    { "id": "csp_travel", "cardId": "chase_sapphire_preferred", "category": "travel", "ratePercent": 5.0, "title": "Travel booked through Chase Travel (points)", "startDate": "2026-01-01" },
+
+    { "id": "bcp_grocery", "cardId": "amex_blue_cash_preferred", "category": "grocery", "ratePercent": 6.0, "title": "U.S. supermarkets", "startDate": "2026-01-01", "capNote": "Up to $6,000 per year, then 1%" },
+    { "id": "bcp_streaming", "cardId": "amex_blue_cash_preferred", "category": "entertainment", "ratePercent": 6.0, "title": "Select U.S. streaming subscriptions", "startDate": "2026-01-01" },
+    { "id": "bcp_gas", "cardId": "amex_blue_cash_preferred", "category": "gas", "ratePercent": 3.0, "title": "U.S. gas stations", "startDate": "2026-01-01" },
+    { "id": "bcp_transit", "cardId": "amex_blue_cash_preferred", "category": "travel", "ratePercent": 3.0, "title": "Transit: rideshare, parking, tolls, trains", "startDate": "2026-01-01" },
+
+    { "id": "bce_grocery", "cardId": "amex_blue_cash_everyday", "category": "grocery", "ratePercent": 3.0, "title": "U.S. supermarkets", "startDate": "2026-01-01", "capNote": "Up to $6,000 per year, then 1%" },
+    { "id": "bce_gas", "cardId": "amex_blue_cash_everyday", "category": "gas", "ratePercent": 3.0, "title": "U.S. gas stations", "startDate": "2026-01-01", "capNote": "Up to $6,000 per year, then 1%" },
+    { "id": "bce_online", "cardId": "amex_blue_cash_everyday", "category": "online", "ratePercent": 3.0, "title": "U.S. online retail purchases", "startDate": "2026-01-01", "capNote": "Up to $6,000 per year, then 1%" },
+
+    { "id": "ccc_top", "cardId": "citi_custom_cash", "category": "grocery", "ratePercent": 5.0, "title": "Top eligible category (if grocery is your top spend)", "details": "5% applies only to your single highest-spend eligible category each billing cycle", "startDate": "2026-01-01", "capNote": "Up to $500 per billing cycle" },
+    { "id": "ccc_top_dining", "cardId": "citi_custom_cash", "category": "dining", "ratePercent": 5.0, "title": "Top eligible category (if dining is your top spend)", "details": "5% applies only to your single highest-spend eligible category each billing cycle", "startDate": "2026-01-01", "capNote": "Up to $500 per billing cycle" },
+    { "id": "ccc_top_gas", "cardId": "citi_custom_cash", "category": "gas", "ratePercent": 5.0, "title": "Top eligible category (if gas is your top spend)", "details": "5% applies only to your single highest-spend eligible category each billing cycle", "startDate": "2026-01-01", "capNote": "Up to $500 per billing cycle" },
+
+    { "id": "disc_q4_online", "cardId": "discover_it", "category": "online", "ratePercent": 5.0, "title": "Q4 rotating: select online retailers", "startDate": "2026-10-01", "endDate": "2026-12-31", "capNote": "Up to $1,500 in purchases this quarter", "requiresActivation": true },
+
+    { "id": "savor_dining", "cardId": "capital_one_savor", "category": "dining", "ratePercent": 3.0, "title": "Dining", "startDate": "2026-01-01" },
+    { "id": "savor_grocery", "cardId": "capital_one_savor", "category": "grocery", "ratePercent": 3.0, "title": "Grocery stores", "details": "Excludes superstores like Walmart and Target", "startDate": "2026-01-01" },
+    { "id": "savor_entertainment", "cardId": "capital_one_savor", "category": "entertainment", "ratePercent": 3.0, "title": "Entertainment & popular streaming", "startDate": "2026-01-01" },
+
+    { "id": "bofa_choice_gas", "cardId": "bofa_customized_cash", "category": "gas", "ratePercent": 3.0, "title": "Choice category (default: gas & EV charging)", "details": "Change the 3% category once a month in the BofA app", "startDate": "2026-01-01", "capNote": "3% and 2% share a $2,500 quarterly cap" },
+    { "id": "bofa_grocery", "cardId": "bofa_customized_cash", "category": "grocery", "ratePercent": 2.0, "title": "Grocery stores & wholesale clubs", "startDate": "2026-01-01", "capNote": "3% and 2% share a $2,500 quarterly cap" }
+  ]
+}
